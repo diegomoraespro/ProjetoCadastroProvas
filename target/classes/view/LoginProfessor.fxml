@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.net.URL?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane id="mainPainel" fx:id="root" prefHeight="500.0" prefWidth="830.0" styleClass="mainFxmlClass" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.LoginProfessorController">
+    <stylesheets>
+        <URL value="@styles/loginprofessor.css" />
+    </stylesheets>
+   <children>
+      <Text layoutX="86.0" layoutY="188.0" strokeType="OUTSIDE" strokeWidth="0.0" text="LOGIN">
+         <font>
+            <Font size="64.0" />
+         </font>
+      </Text>
+      <Text layoutX="439.0" layoutY="243.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Senha" wrappingWidth="55.70684814453125">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Text>
+      <Text layoutX="414.0" layoutY="181.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Matricula" wrappingWidth="123.37109375">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Text>
+      <TextField fx:id="txtMatriculaLogin" layoutX="495.0" layoutY="162.0" prefHeight="25.0" prefWidth="220.0" />
+      <TextField fx:id="txtSenhaLogin" layoutX="495.0" layoutY="224.0" prefHeight="25.0" prefWidth="220.0" />
+      <Button fx:id="btnEntrar" layoutX="571.0" layoutY="349.0" mnemonicParsing="false" onAction="#btnEntrarOnAction" prefHeight="40.0" prefWidth="140.0" text="Entrar">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Button>
+      <Button fx:id="btnCadastrar" layoutX="58.0" layoutY="349.0" mnemonicParsing="false" onAction="#btnCadastrarOnAction" prefHeight="40.0" prefWidth="243.0" text="Cadastrar-se">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Button>
+   </children>
+</AnchorPane>

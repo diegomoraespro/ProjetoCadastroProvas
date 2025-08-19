@@ -1,0 +1,13 @@
+#mainPainel {
+    
+    -fx-background-image: url("img1.png");
+   
+    -fx-background-size: cover;
+    
+}
+
+.button {
+    -fx-background-color: #32CD32;
+}
+
+

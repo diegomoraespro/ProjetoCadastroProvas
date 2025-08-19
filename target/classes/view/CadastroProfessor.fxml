@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.net.URL?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane id="mainPainel" fx:id="root" prefHeight="500.0" prefWidth="830.0" styleClass="mainFxmlClass" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.CadastroProfessorController">
+    <stylesheets>
+        <URL value="@styles/cadastroprofessor.css" />
+    </stylesheets>
+   <children>
+      <Text layoutX="260.0" layoutY="84.0" strokeType="OUTSIDE" strokeWidth="0.0" text="CADASTRE-SE" wrappingWidth="317.1695251464844">
+         <font>
+            <Font size="48.0" />
+         </font>
+      </Text>
+      <Text layoutX="391.0" layoutY="177.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Nome" wrappingWidth="56.323059082031136">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Text>
+      <TextField fx:id="txtNome" layoutX="446.0" layoutY="158.0" prefHeight="26.0" prefWidth="294.0" />
+      <TextField fx:id="txtMatricula" layoutX="107.0" layoutY="158.0" prefHeight="26.0" prefWidth="258.0" />
+      <Text layoutX="29.0" layoutY="176.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Matricula" wrappingWidth="77.12304687499989">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Text>
+      <Text layoutX="391.0" layoutY="243.0" strokeType="OUTSIDE" strokeWidth="0.0" text="E-mail" wrappingWidth="56.32305908203125">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Text>
+      <TextField fx:id="txtEmail" layoutX="446.0" layoutY="223.0" prefHeight="25.0" prefWidth="293.0" />
+      <Text layoutX="50.0" layoutY="242.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Senha" wrappingWidth="56.323059082031136">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Text>
+      <TextField fx:id="txtSenha" layoutX="107.0" layoutY="222.0" prefHeight="26.0" prefWidth="258.0" />
+      <Button fx:id="btnEnviar" layoutX="446.0" layoutY="383.0" mnemonicParsing="false" onAction="#btnEnviarOnAction" prefHeight="40.0" prefWidth="294.0" text="Enviar Cadastro">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Button>
+      <Button fx:id="btnLogin" layoutX="97.0" layoutY="383.0" mnemonicParsing="false" onAction="#btnLoginOnAction" prefHeight="40.0" prefWidth="190.0" text="Voltar">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Button>
+   </children>
+</AnchorPane>

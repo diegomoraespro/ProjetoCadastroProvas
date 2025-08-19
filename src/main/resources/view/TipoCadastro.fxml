@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.net.URL?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane id="mainPainel" fx:id="root" prefHeight="500.0" prefWidth="830.0" styleClass="mainFxmlClass" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.TipoCadastroController">
+    <stylesheets>
+        <URL value="@styles/tipocadastro.css" />
+    </stylesheets>
+   <children>
+      <Button fx:id="btnSelecaoCurso" layoutX="293.0" layoutY="108.0" mnemonicParsing="false" onAction="#btnSelecaoCursoOnAction" prefHeight="51.0" prefWidth="262.0" text="Curso">
+         <font>
+            <Font size="24.0" />
+         </font>
+      </Button>
+      <Button fx:id="btnSelecaoTurma" layoutX="293.0" layoutY="180.0" mnemonicParsing="false" onAction="#btnSelecaoTurmaOnAction" prefHeight="51.0" prefWidth="262.0" text="Turma">
+         <font>
+            <Font size="24.0" />
+         </font>
+      </Button>
+      <Button fx:id="btnSelecaoDisciplina" layoutX="293.0" layoutY="250.0" mnemonicParsing="false" onAction="#btnSelecaoDisciplinaOnAction" prefHeight="51.0" prefWidth="262.0" text="Disciplina">
+         <font>
+            <Font size="24.0" />
+         </font>
+      </Button>
+      <Button fx:id="btnSelecaoLocal" layoutX="293.0" layoutY="322.0" mnemonicParsing="false" onAction="#btnSelecaoLocalOnAction" prefHeight="51.0" prefWidth="262.0" text="Local">
+         <font>
+            <Font size="24.0" />
+         </font>
+      </Button>
+      <Text layoutX="1.0" layoutY="65.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Seleção de Tipos de Cadastro" textAlignment="CENTER" wrappingWidth="830.0">
+         <font>
+            <Font name="SansSerif Regular" size="36.0" />
+         </font>
+      </Text>
+      <Button fx:id="btnVoltarTipoCadastro" layoutX="293.0" layoutY="396.0" mnemonicParsing="false" onAction="#btnVoltarTipoCadastroOnAction" prefHeight="51.0" prefWidth="262.0" text="Voltar">
+         <font>
+            <Font size="24.0" />
+         </font>
+      </Button>
+   </children>
+</AnchorPane>

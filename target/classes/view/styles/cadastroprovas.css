@@ -1,0 +1,69 @@
+#mainPainel {
+    
+    -fx-background-image: url("img1.png");
+   
+  background-size: cover;
+    
+}
+
+.button {
+    -fx-background-color: #32CD32;
+}
+
+#vBoxCurso{
+        -fx-background-color: #ffffe0;
+
+}
+#vBoxLocal{
+        -fx-background-color: #ffffe0;
+
+}
+#vBoxTurma{
+        -fx-background-color: #ffffe0;
+
+}
+#vBoxDisciplina{
+        -fx-background-color: #ffffe0;
+
+}
+#vBoxHora{
+        -fx-background-color: #ffffe0;
+
+}
+#vBoxData{
+        -fx-background-color: #ffffe0;
+
+
+}
+
+.menu-button {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+    -fx-alignment: center;
+}
+
+.combo-box {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+    -fx-alignment: center; 
+    
+}
+
+.dater-picker {
+     -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+    -fx-alignment: center;
+    
+}
+
+#vBoxProvas{
+    
+    -fx-background-color: #808080;
+}
+
+
+
+

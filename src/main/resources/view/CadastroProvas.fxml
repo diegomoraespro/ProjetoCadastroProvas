@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.net.URL?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane id="mainPainel" fx:id="root" prefHeight="500.0" prefWidth="830.0" styleClass="mainFxmlClass" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.CadastroProvasController">
+    <stylesheets>
+        <URL value="@styles/cadastroprovas.css" />
+    </stylesheets>
+   <children>
+      <VBox fx:id="vBoxCurso" layoutX="82.0" layoutY="117.0" prefHeight="257.0" prefWidth="112.0">
+         <children>
+            <ComboBox fx:id="comboCurso" onAction="#onCursoSelecionado" prefWidth="150.0" promptText="Curso" />
+         </children>
+      </VBox>
+      <VBox fx:id="vBoxLocal" layoutX="194.0" layoutY="117.0" prefHeight="258.0" prefWidth="112.0">
+         <children>
+            <ComboBox fx:id="comboTurma" onAction="#onTurmaSelecionado" prefWidth="150.0" promptText="Turma" />
+         </children>
+      </VBox>
+      <VBox fx:id="vBoxTurma" layoutX="306.0" layoutY="117.0" prefHeight="258.0" prefWidth="112.0">
+         <children>
+            <ComboBox fx:id="comboDisciplina" prefWidth="150.0" promptText="Disciplina" />
+         </children>
+      </VBox>
+      <VBox fx:id="vBoxDisciplina" layoutX="418.0" layoutY="117.0" prefHeight="258.0" prefWidth="112.0">
+         <children>
+            <ComboBox fx:id="ajustarLocal" prefHeight="26.0" prefWidth="165.0" promptText="Local" />
+         </children>
+      </VBox>
+      <VBox fx:id="vBoxHora" layoutX="530.0" layoutY="117.0" prefHeight="258.0" prefWidth="112.0">
+         <children>
+            <ComboBox fx:id="ajustarHora" prefHeight="26.0" prefWidth="111.0" promptText="Hora" />
+         </children>
+      </VBox>
+      <VBox fx:id="vBoxData" layoutX="642.0" layoutY="117.0" prefHeight="258.0" prefWidth="111.0">
+         <children>
+            <DatePicker fx:id="ajustarData" editable="false" prefHeight="31.0" prefWidth="111.0" promptText="00/00/0000" />
+         </children>
+      </VBox>
+      <VBox fx:id="vBoxProvas" layoutX="81.0" layoutY="70.0" prefHeight="47.0" prefWidth="672.0">
+         <children>
+            <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Agendar Prova" textAlignment="CENTER" wrappingWidth="670.5368041992188">
+               <font>
+                  <Font size="31.0" />
+               </font>
+            </Text>
+         </children>
+      </VBox>
+      <HBox layoutX="82.0" layoutY="390.0" prefHeight="100.0" prefWidth="671.0" spacing="20.0">
+         <children>
+            <Button fx:id="btnMarcarProva" mnemonicParsing="false" onAction="#btnMarcarProvaOnAction" prefHeight="40.0" prefWidth="163.0" text="Agendar" textAlignment="CENTER">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </Button>
+            <Button fx:id="btnProvasMarcadas" mnemonicParsing="false" onAction="#btnProvasMarcadasOnAction" prefHeight="40.0" prefWidth="152.0" text="Provas Marcadas">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </Button>
+            <Button fx:id="btnEditarProva" mnemonicParsing="false" onAction="#btnEditarProvaOnAction" prefHeight="40.0" prefWidth="152.0" text="Editar">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </Button>
+            <Button fx:id="btnSair" mnemonicParsing="false" onAction="#btnSairOnAction" prefHeight="40.0" prefWidth="152.0" text="Sair">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </Button>
+         </children>
+      </HBox>
+      <Button fx:id="btnAreaAdmin" layoutX="82.0" layoutY="27.0" mnemonicParsing="false" onAction="#btnAreaAdminOnAction" prefHeight="22.0" prefWidth="150.0" text="Área Administrador">
+         <font>
+            <Font size="10.0" />
+         </font>
+      </Button>
+   </children>
+</AnchorPane>

@@ -1,0 +1,18 @@
+#mainPainel {
+    
+    -fx-background-image: url("img1.png");
+    
+  background-size: cover;
+}
+
+
+.button {
+    -fx-background-color: #32CD32;
+}
+
+#vBoxProvasMarcadas{
+    
+    -fx-background-color: #808080;
+}
+
+
