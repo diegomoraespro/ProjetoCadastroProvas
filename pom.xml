@@ -43,7 +43,7 @@
                 <version>0.0.8</version>
                 <configuration>
                     <mainClass>start.App</mainClass>
-                    <javafxVersion>23.0.1</javafxVersion>
+
                 </configuration>
                 <executions>
                     <execution>
